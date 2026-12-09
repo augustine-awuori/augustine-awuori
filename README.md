@@ -5,6 +5,7 @@
   <a href="https://x.com/awuoriaugustine"><img src="https://img.shields.io/badge/X-%40awuoriaugustine-111111?style=flat-square&logo=x&logoColor=white" alt="X @awuoriaugustine" /></a>
   <a href="https://play.google.com/store/apps/details?id=sparkler.website"><img src="https://img.shields.io/badge/Sparkler-Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Sparkler on Google Play" /></a>
   <a href="https://the-editors-two.vercel.app/sauti-studio/"><img src="https://img.shields.io/badge/Sauti%20Studio-download-ee9f31?style=flat-square" alt="Download Sauti Studio" /></a>
+  <a href="https://apps.microsoft.com/detail/9P9HMKHNH1VJ"><img src="https://img.shields.io/badge/Sauti%20Studio-Microsoft%20Store-0067b8?style=flat-square&logo=microsoft&logoColor=white" alt="Sauti Studio on the Microsoft Store" /></a>
 </p>
 
 ## Hi, I'm Augustine 👋
@@ -12,7 +13,7 @@
 I'm a full-stack developer in Nairobi. I build products end to end, from the database to the app in someone's hand, and I keep them running after launch.
 
 - 📱 I'm the **lead developer of [Sparkler](https://www.sparkler.co.ke)**, a social network for university students. It has an Android app on Google Play, a web app and an API.
-- 🎙️ I'm building **[Sauti Studio](https://the-editors-two.vercel.app/sauti-studio/)**, a desktop audio editor that lets journalists edit interviews by their transcript, offline.
+- 🎙️ I build and ship **[Sauti Studio](https://the-editors-two.vercel.app/sauti-studio/)**, a desktop audio editor that lets journalists edit interviews by their transcript, offline. It's on the [Microsoft Store](https://apps.microsoft.com/detail/9P9HMKHNH1VJ), and version 0.1.5 is out.
 - 💼 **I'm open to new roles.** Write to me at **codewithaugustine@gmail.com**.
 
 ## Featured work
@@ -36,19 +37,21 @@ Students at Kisii University use it to post, discuss what matters to them and jo
 *Sauti* is Kiswahili for "voice". This desktop app for Windows and macOS cuts interviews, cleans up voices and exports at broadcast loudness. It keeps Adobe Audition's names, layout and shortcuts, so people switching from it don't have to relearn anything. Nothing is uploaded: everything runs on the user's computer.
 
 - **Edit by transcript:** offline speech-to-text with whisper.cpp in 10 languages, including Kiswahili, Somali and Amharic. Deleting words cuts the audio, and each cut lands in the quiet between words.
+- **Who said what, in any language:** it tells the voices in an interview apart (sherpa-onnx) and translates the transcript (MADLAD-400 on llama.cpp), still all offline.
 - **Clean up a voice in one click:** noise, harsh "s" sounds, pops, clicks and mains hum. Then export at broadcast loudness, measured to EBU R128 / BS.1770.
 - **In three languages:** the interface is in English, Kiswahili and French.
+- **Shipped like a product:** a one-click Windows setup and a [Microsoft Store](https://apps.microsoft.com/detail/9P9HMKHNH1VJ) listing, with notarized Mac builds to come. It updates itself from GitHub releases: downloads are checked against their SHA-256 and resume over a weak connection. Its website follows each release by itself.
 - **How it's built:** Electron, React 19, TypeScript and Zustand. Every edit is an Immer patch, so undo comes for free. Playback (in an audio worklet) and export share one mixer, so the exported file sounds exactly like what was heard. The domain logic and the audio engine are pure TypeScript, tested with Vitest. FFmpeg and whisper.cpp sit behind adapters, so tests can swap them for fakes. Mac builds run on GitHub Actions.
 
 <img src="assets/sauti-studio-multitrack.png" alt="Sauti Studio's multitrack editor with a voice-over, two interviews, natural sound and music on four coloured tracks" width="100%" />
 
-[Download](https://the-editors-two.vercel.app/sauti-studio/) · [Features](https://the-editors-two.vercel.app/sauti-studio/features/) · [Releases](https://github.com/augustine-awuori/sauti-studio-releases)
+[Download](https://the-editors-two.vercel.app/sauti-studio/) · [Microsoft Store](https://apps.microsoft.com/detail/9P9HMKHNH1VJ) · [Features](https://the-editors-two.vercel.app/sauti-studio/features/) · [Releases](https://github.com/augustine-awuori/sauti-studio-releases)
 
 ### More projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**The Editors**](https://the-editors-two.vercel.app) | The website where Sauti Studio is downloaded. React renders every page when the site is built, so the pages work without JavaScript. It has a strict content security policy, and a check drives the built site in Edge before each release. | React, Vite, TypeScript, Playwright, Vercel |
+| [**The Editors**](https://the-editors-two.vercel.app) | The website where Sauti Studio is downloaded and taught, lesson by lesson. React renders every page when the site is built, so the pages work without JavaScript. It has a strict content security policy, a check drives the built site in Edge before each release, and a GitHub workflow brings in each new release by itself. | React, Vite, TypeScript, Playwright, Vercel |
 | [**Campus Mart**](https://github.com/augustine-awuori/amazing) | A marketplace where Kisii University students buy and sell, with real-time updates and notifications. | React, TypeScript, Chakra UI, Firebase |
 | [**Learn Kenyan Languages**](https://github.com/augustine-awuori/LearnKenyanLanguages) | A website for learning Kenya's languages. | JavaScript |
 | [**Kisii University Alumni**](https://github.com/augustine-awuori/kisii-alumnis) | A site that collects alumni details. | TypeScript |
@@ -71,7 +74,7 @@ Students at Kisii University use it to post, discuss what matters to them and jo
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white) |
 | **Desktop** | ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![whisper.cpp](https://img.shields.io/badge/whisper.cpp-1f2937?style=flat-square) |
 | **Testing** | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing%20Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white) |
-| **Shipping** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white) |
+| **Shipping** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white) ![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-0067b8?style=flat-square&logo=microsoft&logoColor=white) |
 
 ---
 
