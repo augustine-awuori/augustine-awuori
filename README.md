@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Augustine Awuori, full-stack developer for mobile, web and desktop, in Nairobi, Kenya" width="100%" />
+<img src="assets/banner.svg" alt="Augustine Awuori, full-stack developer for mobile, web and desktop, in New Milford, New Jersey" width="100%" />
 
 <p align="center">
   <a href="mailto:codewithaugustine@gmail.com"><img src="https://img.shields.io/badge/Email-codewithaugustine%40gmail.com-0f9b7a?style=flat-square&logo=gmail&logoColor=white" alt="Email codewithaugustine@gmail.com" /></a>
@@ -10,7 +10,7 @@
 
 ## Hi, I'm Augustine 👋
 
-I'm a full-stack developer in Nairobi. I build products end to end, from the database to the app in someone's hand, and I keep them running after launch.
+I'm a full-stack developer in New Milford, New Jersey. I build products end to end, from the database to the app in someone's hand, and I keep them running after launch.
 
 - 📱 I'm the **lead developer of [Sparkler](https://www.sparkler.co.ke)**, a social network for university students. It has an Android app on Google Play, a web app and an API.
 - 🎙️ I build and ship **[Sauti Studio](https://the-editors-two.vercel.app/sauti-studio/)**, a desktop audio editor that lets journalists edit interviews by their transcript, offline. It's on the [Microsoft Store](https://apps.microsoft.com/detail/9P9HMKHNH1VJ), and version 0.1.5 is out.
